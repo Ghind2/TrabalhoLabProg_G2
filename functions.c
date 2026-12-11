@@ -83,7 +83,17 @@ int **mat1_2() {
 
     srand(time(NULL));//Faz com que os valores do rand sejam todos direfentes a cada ciclo.
 
-    int **Mat;
+    int **Mat = malloc(sizeof(int *) * 16);
+    for (int i=0; i<16; i++) {
+        Mat[i] = malloc(sizeof(int) * 16);
+        if (Mat[i]==NULL) {
+            free(Mat[i]);
+        }
+    }
+    if (Mat == NULL) {
+        free(Mat);
+        return NULL;
+    }
 
     //Ciclo que copia o Vetor Principal na 1ª linha da matriz.
     for (int i=0; i<16; i++) {

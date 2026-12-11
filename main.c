@@ -107,9 +107,10 @@ int main() {
 
                 case 10:
                     if (mat != NULL) {
-                        calcDet1(mat, 16);
+                        long long det = calcDet2(mat, 16);
+                        printf("\n  Determinante da matriz 16x16: %lld\n", det);
                     } else {
-                        printf("  [!] Execute a opcao 9 primeiro para gerar a matriz 16x16.\n");
+                        printf("\n  [!] Execute a opcao 9 primeiro para gerar a matriz 16x16.\n");
                     }
                     break;
 
