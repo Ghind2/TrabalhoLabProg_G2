@@ -121,7 +121,6 @@ int **mat1_2() {
 
         }
     }
-    return Mat;
 }
 
 void calchalf() {
@@ -323,70 +322,13 @@ int **Nmatr(int vetor[16]) {
     return matriz;
 }
 
-int **resizemat(int **mats,int l,int c,int size) {
-
-    int **copmat= malloc(sizeof(int *) * (size-1));
-    if (copmat == NULL) return NULL;
-        for (int i = 0; i < size-1; i++) {
-            copmat[i] = malloc(sizeof(int) * (size-1));
-            if (copmat[i] == NULL) {
-                for (int k = 0; k < i; k++) {
-                    free(copmat[k]);
-                }
-                free(copmat);
-                return NULL;
-            }
-        }
-    int cp_l = 0;
-    for (int i = 0; i < size; i++) {
-        if (i==l) continue;
-
-        int cp_c = 0;
-        for (int j = 0; j < size; j++) {
-            if (j==c) continue;
-
-            copmat[cp_l][cp_c] = mats[i][j];
-            cp_c++;
-        }
-        cp_l++;
-    }
-    return copmat;
-}
-
-int calcDet1(int **mats,int size) {
-    if (size == 2) {
-        return mats[0][0]*mats[1][1] - mats[0][1]*mats[1][0];
-    }
-
-    int det =0;
-    for (int i = 0; i < size; i++) {
-        int **submat = resizemat(mats,0,i,size);
-        if (submat == NULL) {
-            return 0;
-        }
-        int det_sub = calcDet1(submat,size-1);
-
-        for (int k = 0; k < size-1; k++) {
-            free(submat[k]);
-        }
-        free(submat);
-
-        if (i % 2 == 0) {
-            det += mats[0][i] * det_sub;
-        } else {
-            det -= mats[0][i] * det_sub;
-        }
-    }
-    return det;
-}
-
 
 
 // Computes the exact integer determinant of a square matrix using the Bareiss algorithm.
 // mats: double pointer to the original integer matrix (remains unmodified).
 // size: dimension of the square matrix (e.g., 16).
 // Returns the exact determinant as a 64-bit integer (long long), or 0 on allocation failure.
-long long calcDet2(int **mats, int size) {
+long long calcDet(int **mats, int size) {
     // 1. Allocate an independent copy in long long to avoid overflow in intermediate calculations
     long long **cop = malloc(sizeof(long long *) * size);
     if (cop == NULL) return 0;

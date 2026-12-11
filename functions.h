@@ -106,25 +106,15 @@ void mmcvet();
 int **Nmatr(int vetor[16]);
 
 /**
- * @brief Computes the determinant of a dynamically allocated matrix.
+ * @brief Computes the exact integer determinant of a square matrix using the Bareiss algorithm.
  *
- * @param mat Double pointer to the input matrix.
- * @return Integer value of the computed determinant.
+ * @param mats Double pointer to the square integer matrix.
+ * @param size Dimension of the square matrix (e.g., 16).
+ * @return Exact determinant as a long long, or 0 on allocation failure or zero column.
  *
- * @pre Valid allocated and initialized matrix (and prior matrix generation executed if required).
- * @post The determinant is computed, printed to the screen, and returned.
+ * @pre Square matrix allocated with at least size x size elements and non-null pointers.
+ * @post Original matrix remains unmodified, temporary memory is freed, and determinant is returned.
  */
-int calcDet1(int **mats, int size);
-// OU
-
-/**
- * @file det_fast.c
- * @brief Fast exact determinant calculation for square integer matrices using Bareiss elimination.
- *
- * Allocates an independent 64-bit copy of the input matrix so the original matrix
- * remains unmodified, performs exact integer row operations, and releases all
- * temporary heap memory before returning.
- */
-long long calcDet2(int **mats, int size);
+long long calcDet(int **mats, int size);
 
 #endif //T_LAB_PROG_FUNCTIONS_H
