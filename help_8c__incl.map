@@ -1,0 +1,7 @@
+<map id="help.c" name="help.c">
+<area shape="rect" id="Node000001" title=" " alt="" coords="52,5,112,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,71,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,32,56,69,51,66,72,35"/>
+<area shape="rect" id="Node000003" href="$help_8h.html" title="Interactive terminal help, reference manual, and menu display routines for VecLab 16." alt="" coords="95,81,157,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="91,31,113,68,108,68,89,36"/>
+</map>

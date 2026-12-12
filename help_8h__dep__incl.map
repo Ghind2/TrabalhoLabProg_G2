@@ -1,0 +1,7 @@
+<map id="help.h" name="help.h">
+<area shape="rect" id="Node000001" title="Interactive terminal help, reference manual, and menu display routines for VecLab 16." alt="" coords="48,5,109,33"/>
+<area shape="rect" id="Node000002" href="$help_8c.html" title=" " alt="" coords="5,81,66,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,46,45,82,41,79,60,47"/>
+<area shape="rect" id="Node000003" href="$main_8c.html" title="Interactive entry point and command loop for the VecLab 16 application." alt="" coords="90,81,155,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="95,44,117,81,112,80,92,49"/>
+</map>

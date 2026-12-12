@@ -1,0 +1,7 @@
+<map id="functions.h" name="functions.h">
+<area shape="rect" id="Node000001" title="Declarations of functions used to manipulate vectors and matrices in the program." alt="" coords="56,5,149,33"/>
+<area shape="rect" id="Node000002" href="$functions_8c.html" title=" " alt="" coords="5,81,98,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,45,63,82,58,79,82,47"/>
+<area shape="rect" id="Node000003" href="$main_8c.html" title="Interactive entry point and command loop for the VecLab 16 application." alt="" coords="122,81,187,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,43,148,81,142,80,119,48"/>
+</map>
