@@ -112,9 +112,13 @@ Include dependency graph for help-grupo2.c:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a97ee70a8770dc30d06c744b24eb2fcfc" id="r_a97ee70a8770dc30d06c744b24eb2fcfc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97ee70a8770dc30d06c744b24eb2fcfc">help</a> ()</td></tr>
-<tr class="memdesc:a97ee70a8770dc30d06c744b24eb2fcfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the quick help summary and command usage examples to standard output.  <br /></td></tr>
+<tr class="memdesc:a97ee70a8770dc30d06c744b24eb2fcfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays quick usage instructions, available operations, and system commands.  <br /></td></tr>
 <tr class="memitem:a1ca15db50181873d2fbc4f15bd64642b" id="r_a1ca15db50181873d2fbc4f15bd64642b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ca15db50181873d2fbc4f15bd64642b">help_funcao</a> (int num_funcao)</td></tr>
-<tr class="memdesc:a1ca15db50181873d2fbc4f15bd64642b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints detailed technical help for a specific menu or system option.  <br /></td></tr>
+<tr class="memdesc:a1ca15db50181873d2fbc4f15bd64642b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays detailed help for a specific menu option.  <br /></td></tr>
+<tr class="memitem:a2a9b5fce8e448ca0e7d9a9f3cc0bb19b" id="r_a2a9b5fce8e448ca0e7d9a9f3cc0bb19b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a9b5fce8e448ca0e7d9a9f3cc0bb19b">man_page</a> ()</td></tr>
+<tr class="memdesc:a2a9b5fce8e448ca0e7d9a9f3cc0bb19b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the full reference manual page for VecLab 16.  <br /></td></tr>
+<tr class="memitem:a885611589f6294afada89fe88362e863" id="r_a885611589f6294afada89fe88362e863"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a885611589f6294afada89fe88362e863">main_menu</a> ()</td></tr>
+<tr class="memdesc:a885611589f6294afada89fe88362e863"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays the main operations menu grouped by vector and matrix tasks.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Interactive terminal help, reference manual, and menu display routines for VecLab 16. </p>
@@ -136,9 +140,8 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Displays quick usage instructions, available operations, and system commands. </p>
 <p>Prints the quick help summary and command usage examples to standard output. </p>
-<p>Lists available vector and matrix operations (1 to 10), system and navigation commands, and sample interactive prompts for <code>veclab16</code>.</p>
-<dl class="section post"><dt>Postcondition</dt><dd>Quick usage instructions and command listings are written to <code>stdout</code>. </dd></dl>
 
 </div>
 </div>
@@ -157,15 +160,54 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Prints detailed technical help for a specific menu or system option. </p>
-<p>Displays synopsis, description, input requirements, and preconditions for the requested option number, or an invalid-option notice if <code class="param">num_funcao</code> is not recognized.</p>
+<p>Displays detailed help for a specific menu option. </p>
+<p>Prints detailed technical help for a specific menu or system option.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">num_funcao</td><td>Option identifier to describe (valid values: <code>0</code> through <code>11</code>). </td></tr>
+    <tr><td class="paramname">num_funcao</td><td>Option number selected by the user. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section post"><dt>Postcondition</dt><dd>Option-specific help text is written to <code>stdout</code>. </dd></dl>
+
+</div>
+</div>
+<a id="a885611589f6294afada89fe88362e863" name="a885611589f6294afada89fe88362e863"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a885611589f6294afada89fe88362e863">&#9670;&#160;</a></span>main_menu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void main_menu </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Displays the main operations menu grouped by vector and matrix tasks. </p>
+<p>Displays the formatted main menu of vector and matrix operations. </p>
+
+</div>
+</div>
+<a id="a2a9b5fce8e448ca0e7d9a9f3cc0bb19b" name="a2a9b5fce8e448ca0e7d9a9f3cc0bb19b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a9b5fce8e448ca0e7d9a9f3cc0bb19b">&#9670;&#160;</a></span>man_page()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void man_page </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Prints the full reference manual page for VecLab 16. </p>
+<p>Prints the complete reference manual page for the VecLab 16 environment. </p>
 
 </div>
 </div>
