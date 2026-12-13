@@ -1,5 +1,5 @@
 /**
- * @file functions.c
+ * @file functions-grupo2.c
  * @authors Guilherme B. Barcelos, Bernardo Dias, Alexandre Ferreira, Simão Viela.
  * @brief Codes of functions used to manipulate vectors and matrices in the program.
  */
@@ -7,7 +7,7 @@
 #include <stdlib.h>
 #include <time.h>
 #include <math.h>
-#include "functions.h"
+#include "functions-grupo2.h"
 
 int VetP[16];
 
