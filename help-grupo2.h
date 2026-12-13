@@ -2,7 +2,7 @@
 #define HELP_H
 
 /**
- * @file help.h
+ * @file help-grupo2.h
  * @author Alexandre Ferreira.
  * @brief Interactive terminal help, reference manual, and menu display routines for VecLab 16.
  *
