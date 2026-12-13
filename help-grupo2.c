@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "help.h"
+#include "help-grupo2.h"
 
 //funcao ajuda (--help)
 void help() {
