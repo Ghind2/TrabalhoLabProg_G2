@@ -3,7 +3,7 @@
 
 /**
  * @file help.h
- * @author Alexandre ...
+ * @author Alexandre Ferreira.
  * @brief Interactive terminal help, reference manual, and menu display routines for VecLab 16.
  *
  * Declares command string macros and user-interface output functions that guide
