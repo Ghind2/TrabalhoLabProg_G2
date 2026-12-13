@@ -49,7 +49,7 @@ var NAVTREEINDEX0 =
 "help-grupo2_8h.html#ab648986e2a51923c2ab539bf19fa6409":[0,0,3,3],
 "help-grupo2_8h_source.html":[0,0,3],
 "index.html":[],
-"main_8c.html":[0,0,4],
-"main_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4":[0,0,4,0],
+"main-grupo2_8c.html":[0,0,4],
+"main-grupo2_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4":[0,0,4,0],
 "pages.html":[]
 };

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['main_2ec_0',['main.c',['../main_8c.html',1,'']]]
+  ['main_2dgrupo2_2ec_0',['main-grupo2.c',['../main-grupo2_8c.html',1,'']]]
 ];
