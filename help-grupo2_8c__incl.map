@@ -1,5 +1,5 @@
 <map id="help&#45;grupo2.c" name="help&#45;grupo2.c">
-<area shape="rect" id="Node000001" title=" " alt="" coords="39,5,149,33"/>
+<area shape="rect" id="Node000001" title="Interactive terminal help, reference manual, and menu display routines for VecLab 16." alt="" coords="39,5,149,33"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,81,71,109"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,32,59,70,55,67,82,35"/>
 <area shape="rect" id="Node000003" href="$help-grupo2_8h.html" title="Interactive terminal help, reference manual, and menu display routines for VecLab 16." alt="" coords="94,81,206,109"/>
