@@ -282,13 +282,14 @@ int prodVet(int vetor[16]) {
 
     for (i = 0; i < 16; i++) {
 
-         
+
             printf("Elemento %d: ", i + 1);
-            scanf("%d", &novoVetor[i]); 
-        } 
+            scanf("%d", &novoVetor[i]);
+        }
 
     for (i = 0; i < 16; i++) {
         soma = soma + vetor[i] * novoVetor[i];
     }
 
     printf("Produto interno: %d\n", soma);
+}
