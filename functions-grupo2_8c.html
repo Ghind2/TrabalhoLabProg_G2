@@ -138,6 +138,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a9d1f76be0ad1d46e8319cf8039ea5a5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the sine (in radians) of each element in <code>VetP</code>.  <br /></td></tr>
 <tr class="memitem:a7de152a07339813388b01a5dff7add89" id="r_a7de152a07339813388b01a5dff7add89"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7de152a07339813388b01a5dff7add89">prodVet</a> (int vetor[16])</td></tr>
 <tr class="memdesc:a7de152a07339813388b01a5dff7add89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the dot product between <code class="param">vetor</code> and a user-supplied 16-element vector.  <br /></td></tr>
+<tr class="memitem:aa553a10d6878b220d490d056dfe810ee" id="r_aa553a10d6878b220d490d056dfe810ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa553a10d6878b220d490d056dfe810ee">mmcvet</a> ()</td></tr>
+<tr class="memdesc:aa553a10d6878b220d490d056dfe810ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the least common multiple (MMC) for each pair of adjacent elements in <code>VetP</code>.  <br /></td></tr>
+<tr class="memitem:a7017d61a9d46f6c6564f3291517a8b25" id="r_a7017d61a9d46f6c6564f3291517a8b25"><td class="memItemLeft" align="right" valign="top">int **&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7017d61a9d46f6c6564f3291517a8b25">Nmatr</a> (int vetor[16])</td></tr>
+<tr class="memdesc:a7017d61a9d46f6c6564f3291517a8b25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates and prints a 16x16 matrix from the product of <code class="param">vetor</code> and a user-supplied row.  <br /></td></tr>
+<tr class="memitem:aace74e3d5d42cbfa1afc5c6b31025b2b" id="r_aace74e3d5d42cbfa1afc5c6b31025b2b"><td class="memItemLeft" align="right" valign="top">long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aace74e3d5d42cbfa1afc5c6b31025b2b">calcDet</a> (int **mats, int size)</td></tr>
+<tr class="memdesc:aace74e3d5d42cbfa1afc5c6b31025b2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exact integer determinant of a square matrix using the Bareiss algorithm.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -148,6 +154,38 @@ Variables</h2></td></tr>
 <div class="textblock"><p>Codes of functions used to manipulate vectors and matrices in the program. </p>
 <dl class="section author"><dt>Authors</dt><dd>Guilherme B. Barcelos, Bernardo Dias, Alexandre Ferreira, Simão Viela </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="aace74e3d5d42cbfa1afc5c6b31025b2b" name="aace74e3d5d42cbfa1afc5c6b31025b2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aace74e3d5d42cbfa1afc5c6b31025b2b">&#9670;&#160;</a></span>calcDet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long long calcDet </td>
+          <td>(</td>
+          <td class="paramtype">int **</td>          <td class="paramname"><span class="paramname"><em>mats</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes the exact integer determinant of a square matrix using the Bareiss algorithm. </p>
+<p>Allocates a working copy in <code>long</code> <code>long</code> to preserve exact divisions and avoid intermediate overflow without modifying the input matrix.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mats</td><td>Double pointer to the original square integer matrix. </td></tr>
+    <tr><td class="paramname">size</td><td>Dimension of the square matrix (for example, <code>16</code>). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Exact determinant as a 64-bit integer (<code>long</code> <code>long</code>), or <code>0</code> on allocation failure. </dd></dl>
+
+</div>
+</div>
 <a id="ac0df5f6e62fa75e31fa1b73aa844f4e9" name="ac0df5f6e62fa75e31fa1b73aa844f4e9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac0df5f6e62fa75e31fa1b73aa844f4e9">&#9670;&#160;</a></span>calchalf()</h2>
 
@@ -251,6 +289,26 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="aa553a10d6878b220d490d056dfe810ee" name="aa553a10d6878b220d490d056dfe810ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa553a10d6878b220d490d056dfe810ee">&#9670;&#160;</a></span>mmcvet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mmcvet </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes and prints the least common multiple (MMC) for each pair of adjacent elements in <code>VetP</code>. </p>
+<p>Groups elements into pairs and computes the LCM (least common multiple). </p>
+
+</div>
+</div>
 <a id="a0b89c0c310ee36cb98e2796e25fcc52b" name="a0b89c0c310ee36cb98e2796e25fcc52b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0b89c0c310ee36cb98e2796e25fcc52b">&#9670;&#160;</a></span>mostrar_vet()</h2>
 
@@ -268,6 +326,33 @@ Variables</h2></td></tr>
 
 <p>Prints the current contents of the main vector <code>VetP</code> to standard output. </p>
 <p>Prints the main vector of the program to the screen. </p>
+
+</div>
+</div>
+<a id="a7017d61a9d46f6c6564f3291517a8b25" name="a7017d61a9d46f6c6564f3291517a8b25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7017d61a9d46f6c6564f3291517a8b25">&#9670;&#160;</a></span>Nmatr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ** Nmatr </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>vetor</em></span>[16]</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Generates and prints a 16x16 matrix from the product of <code class="param">vetor</code> and a user-supplied row. </p>
+<p>Generates and prints a 16x16 matrix from a 16-element vector.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">vetor</td><td>Column/row factor of 16 integers (typically <code>VetP</code>). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Allocated 16x16 matrix pointer, or <code>NULL</code> if memory allocation fails. </dd></dl>
 
 </div>
 </div>
