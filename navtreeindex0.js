@@ -35,8 +35,6 @@ var NAVTREEINDEX0 =
 "globals_vars.html":[0,1,2],
 "help-grupo2_8c.html":[0,0,2],
 "help-grupo2_8c.html#a1ca15db50181873d2fbc4f15bd64642b":[0,0,2,1],
-"help-grupo2_8c.html#a2a9b5fce8e448ca0e7d9a9f3cc0bb19b":[0,0,2,3],
-"help-grupo2_8c.html#a885611589f6294afada89fe88362e863":[0,0,2,2],
 "help-grupo2_8c.html#a97ee70a8770dc30d06c744b24eb2fcfc":[0,0,2,0],
 "help-grupo2_8h.html":[0,0,3],
 "help-grupo2_8h.html#a1ca15db50181873d2fbc4f15bd64642b":[0,0,3,5],
