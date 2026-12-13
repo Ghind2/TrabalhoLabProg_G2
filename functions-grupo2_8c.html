@@ -121,71 +121,33 @@ Include dependency graph for functions-grupo2.c:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:aa3169637ce5d98f0fe453dfa52965b3f" id="r_aa3169637ce5d98f0fe453dfa52965b3f"><td class="memItemLeft" align="right" valign="top">int *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3169637ce5d98f0fe453dfa52965b3f">lervet</a> ()</td></tr>
-<tr class="memdesc:aa3169637ce5d98f0fe453dfa52965b3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the main vector of the program.  <br /></td></tr>
+<tr class="memdesc:aa3169637ce5d98f0fe453dfa52965b3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads and validates the 16 integer elements of the main vector <code>VetP</code>.  <br /></td></tr>
 <tr class="memitem:a0b89c0c310ee36cb98e2796e25fcc52b" id="r_a0b89c0c310ee36cb98e2796e25fcc52b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b89c0c310ee36cb98e2796e25fcc52b">mostrar_vet</a> ()</td></tr>
-<tr class="memdesc:a0b89c0c310ee36cb98e2796e25fcc52b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the main vector of the program to the screen.  <br /></td></tr>
+<tr class="memdesc:a0b89c0c310ee36cb98e2796e25fcc52b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints the current contents of the main vector <code>VetP</code> to standard output.  <br /></td></tr>
 <tr class="memitem:a75254351c02d17646e88261bdd2a414a" id="r_a75254351c02d17646e88261bdd2a414a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75254351c02d17646e88261bdd2a414a">div_3</a> ()</td></tr>
-<tr class="memdesc:a75254351c02d17646e88261bdd2a414a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filters and prints only the elements of the main vector divisible by 3.  <br /></td></tr>
+<tr class="memdesc:a75254351c02d17646e88261bdd2a414a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identifies and prints all elements in <code>VetP</code> that are multiples of 3.  <br /></td></tr>
 <tr class="memitem:a728ad5ccba2dfd99be3dc229c1867fd0" id="r_a728ad5ccba2dfd99be3dc229c1867fd0"><td class="memItemLeft" align="right" valign="top">int **&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a728ad5ccba2dfd99be3dc229c1867fd0">mat1_2</a> ()</td></tr>
-<tr class="memdesc:a728ad5ccba2dfd99be3dc229c1867fd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds a 2x16 matrix with the main vector as the first row and random 1x16 values as the second row.  <br /></td></tr>
+<tr class="memdesc:a728ad5ccba2dfd99be3dc229c1867fd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds and prints a 2x16 matrix with <code>VetP</code> in row 0 and random values in [2, 26] in row 1.  <br /></td></tr>
 <tr class="memitem:ac0df5f6e62fa75e31fa1b73aa844f4e9" id="r_ac0df5f6e62fa75e31fa1b73aa844f4e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0df5f6e62fa75e31fa1b73aa844f4e9">calchalf</a> ()</td></tr>
-<tr class="memdesc:ac0df5f6e62fa75e31fa1b73aa844f4e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sums the first row and the second row of the 2x16 matrix.  <br /></td></tr>
+<tr class="memdesc:ac0df5f6e62fa75e31fa1b73aa844f4e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the element-wise sum of the first and second halves of <code>VetP</code>.  <br /></td></tr>
 <tr class="memitem:a7b1729ddfee972000dff13190ca015b3" id="r_a7b1729ddfee972000dff13190ca015b3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b1729ddfee972000dff13190ca015b3">maxv</a> ()</td></tr>
-<tr class="memdesc:a7b1729ddfee972000dff13190ca015b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds and prints the maximum value of the main vector.  <br /></td></tr>
+<tr class="memdesc:a7b1729ddfee972000dff13190ca015b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds and prints the maximum element in <code>VetP</code>.  <br /></td></tr>
 <tr class="memitem:ac5da0b87a7f36744690d0da582da51be" id="r_ac5da0b87a7f36744690d0da582da51be"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5da0b87a7f36744690d0da582da51be">ord</a> ()</td></tr>
-<tr class="memdesc:ac5da0b87a7f36744690d0da582da51be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts and prints the elements of the main vector except the first and the last.  <br /></td></tr>
+<tr class="memdesc:ac5da0b87a7f36744690d0da582da51be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the interior elements of <code>VetP</code> while keeping the first and last elements in place.  <br /></td></tr>
 <tr class="memitem:a9d1f76be0ad1d46e8319cf8039ea5a5a" id="r_a9d1f76be0ad1d46e8319cf8039ea5a5a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d1f76be0ad1d46e8319cf8039ea5a5a">senvet</a> ()</td></tr>
-<tr class="memdesc:a9d1f76be0ad1d46e8319cf8039ea5a5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the sine (sin(x)) of the values in the main vector.  <br /></td></tr>
+<tr class="memdesc:a9d1f76be0ad1d46e8319cf8039ea5a5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the sine (in radians) of each element in <code>VetP</code>.  <br /></td></tr>
 <tr class="memitem:a7de152a07339813388b01a5dff7add89" id="r_a7de152a07339813388b01a5dff7add89"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7de152a07339813388b01a5dff7add89">prodVet</a> (int vetor[16])</td></tr>
-<tr class="memdesc:a7de152a07339813388b01a5dff7add89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prompts for a new 1x16 vector and operates with the main vector.  <br /></td></tr>
-<tr class="memitem:aa553a10d6878b220d490d056dfe810ee" id="r_aa553a10d6878b220d490d056dfe810ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa553a10d6878b220d490d056dfe810ee">mmcvet</a> ()</td></tr>
-<tr class="memdesc:aa553a10d6878b220d490d056dfe810ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Groups elements into pairs and computes the LCM (least common multiple).  <br /></td></tr>
-<tr class="memitem:a7017d61a9d46f6c6564f3291517a8b25" id="r_a7017d61a9d46f6c6564f3291517a8b25"><td class="memItemLeft" align="right" valign="top">int **&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7017d61a9d46f6c6564f3291517a8b25">Nmatr</a> (int vetor[16])</td></tr>
-<tr class="memdesc:a7017d61a9d46f6c6564f3291517a8b25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generates and prints a 16x16 matrix from a 16-element vector.  <br /></td></tr>
-<tr class="memitem:aace74e3d5d42cbfa1afc5c6b31025b2b" id="r_aace74e3d5d42cbfa1afc5c6b31025b2b"><td class="memItemLeft" align="right" valign="top">long long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aace74e3d5d42cbfa1afc5c6b31025b2b">calcDet</a> (int **mats, int size)</td></tr>
-<tr class="memdesc:aace74e3d5d42cbfa1afc5c6b31025b2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exact integer determinant of a square matrix using the Bareiss algorithm.  <br /></td></tr>
+<tr class="memdesc:a7de152a07339813388b01a5dff7add89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes and prints the dot product between <code class="param">vetor</code> and a user-supplied 16-element vector.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a1aadccad974c86c408c58dc77f05150d" id="r_a1aadccad974c86c408c58dc77f05150d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1aadccad974c86c408c58dc77f05150d">VetP</a> [16]</td></tr>
+<tr class="memdesc:a1aadccad974c86c408c58dc77f05150d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Primary 16-element vector storing integer values in [2, 26] shared across operations.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Codes of functions used to manipulate vectors and matrices in the program. </p>
-<dl class="section author"><dt>Authors</dt><dd>Guilherme B. Barcelos, Bernardo Dias, Alexandre Ferreira, Simão Viela. </dd></dl>
+<dl class="section author"><dt>Authors</dt><dd>Guilherme B. Barcelos, Bernardo Dias, Alexandre Ferreira, Simão Viela </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="aace74e3d5d42cbfa1afc5c6b31025b2b" name="aace74e3d5d42cbfa1afc5c6b31025b2b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aace74e3d5d42cbfa1afc5c6b31025b2b">&#9670;&#160;</a></span>calcDet()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">long long calcDet </td>
-          <td>(</td>
-          <td class="paramtype">int **</td>          <td class="paramname"><span class="paramname"><em>mats</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Computes the exact integer determinant of a square matrix using the Bareiss algorithm. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">mats</td><td>Double pointer to the square integer matrix. </td></tr>
-    <tr><td class="paramname">size</td><td>Dimension of the square matrix (e.g., 16). </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Exact determinant as a long long, or 0 on allocation failure or zero column.</dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>Square matrix allocated with at least size x size elements and non-null pointers. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>Original matrix remains unmodified, temporary memory is freed, and determinant is returned. </dd></dl>
-
-</div>
-</div>
 <a id="ac0df5f6e62fa75e31fa1b73aa844f4e9" name="ac0df5f6e62fa75e31fa1b73aa844f4e9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac0df5f6e62fa75e31fa1b73aa844f4e9">&#9670;&#160;</a></span>calchalf()</h2>
 
@@ -201,9 +163,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Computes and prints the element-wise sum of the first and second halves of <code>VetP</code>. </p>
 <p>Sums the first row and the second row of the 2x16 matrix. </p>
-<dl class="section pre"><dt>Precondition</dt><dd>2x16 matrix created and stored in the double pointer. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The result of the row-wise sum is printed to the screen. </dd></dl>
 
 </div>
 </div>
@@ -222,9 +183,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Identifies and prints all elements in <code>VetP</code> that are multiples of 3. </p>
 <p>Filters and prints only the elements of the main vector divisible by 3. </p>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated in the main code. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>Elements of the main vector divisible by 3 are printed to the screen. </dd></dl>
 
 </div>
 </div>
@@ -243,10 +203,10 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Reads the main vector of the program. </p>
-<dl class="section return"><dt>Returns</dt><dd>Pointer to the main vector read or allocated.</dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>Have a pointer or array available to store the read values. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The read values are stored and available in the main vector pointer in main. </dd></dl>
+<p>Reads and validates the 16 integer elements of the main vector <code>VetP</code>. </p>
+<p>Reads the main vector of the program.</p>
+<p>Prompts the user for each element in the closed interval [2, 26] and repeats input for any out-of-range value until valid.</p>
+<dl class="section return"><dt>Returns</dt><dd>Pointer to the populated <code>VetP</code> array. </dd></dl>
 
 </div>
 </div>
@@ -265,10 +225,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Builds a 2x16 matrix with the main vector as the first row and random 1x16 values as the second row. </p>
-<dl class="section return"><dt>Returns</dt><dd>Double pointer to the created 2x16 matrix.</dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and a double pointer available in main to store the matrix. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The 2x16 matrix is printed to the screen and stored in the double pointer in main. </dd></dl>
+<p>Builds and prints a 2x16 matrix with <code>VetP</code> in row 0 and random values in [2, 26] in row 1. </p>
+<p>Builds a 2x16 matrix with the main vector as the first row and random 1x16 values as the second row.</p>
+<dl class="section return"><dt>Returns</dt><dd>Allocated matrix pointer, or <code>NULL</code> if memory allocation fails. </dd></dl>
 
 </div>
 </div>
@@ -287,30 +246,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Finds and prints the maximum element in <code>VetP</code>. </p>
 <p>Finds and prints the maximum value of the main vector. </p>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and stored in the corresponding pointer or array. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The maximum value is printed to the screen without modifying the vector values. </dd></dl>
-
-</div>
-</div>
-<a id="aa553a10d6878b220d490d056dfe810ee" name="aa553a10d6878b220d490d056dfe810ee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa553a10d6878b220d490d056dfe810ee">&#9670;&#160;</a></span>mmcvet()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void mmcvet </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Groups elements into pairs and computes the LCM (least common multiple). </p>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and stored in the corresponding pointer or array. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The LCM results for the pairs are printed to the screen. </dd></dl>
 
 </div>
 </div>
@@ -329,37 +266,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Prints the current contents of the main vector <code>VetP</code> to standard output. </p>
 <p>Prints the main vector of the program to the screen. </p>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated in the main code. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The values of the main vector are printed to the user for verification. </dd></dl>
-
-</div>
-</div>
-<a id="a7017d61a9d46f6c6564f3291517a8b25" name="a7017d61a9d46f6c6564f3291517a8b25"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7017d61a9d46f6c6564f3291517a8b25">&#9670;&#160;</a></span>Nmatr()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int ** Nmatr </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>vetor</em></span>[16]</td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Generates and prints a 16x16 matrix from a 16-element vector. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">vetor</td><td>Vector of 16 integers used as the basis for the matrix. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Double pointer to the created 16x16 matrix.</dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and prior matrix/operation executed as required by the program logic. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>A new 16x16 matrix is created, stored in main, and printed to the screen. </dd></dl>
 
 </div>
 </div>
@@ -378,9 +286,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Sorts the interior elements of <code>VetP</code> while keeping the first and last elements in place. </p>
 <p>Sorts and prints the elements of the main vector except the first and the last. </p>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and stored in the corresponding pointer or array. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The sorted interior elements are printed without storing the result in a variable in main. </dd></dl>
 
 </div>
 </div>
@@ -399,16 +306,15 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Prompts for a new 1x16 vector and operates with the main vector. </p>
+<p>Computes and prints the dot product between <code class="param">vetor</code> and a user-supplied 16-element vector. </p>
+<p>Prompts for a new 1x16 vector and operates with the main vector.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">vetor</td><td>Vector of 16 integers used in the operation. </td></tr>
+    <tr><td class="paramname">vetor</td><td>Input vector of 16 integers (typically <code>VetP</code>). </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>Integer result computed by the function.</dd></dl>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and a valid 16-element vector provided. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>The result of the multiplication between the vectors is printed and returned. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Function return value (currently without an explicit <code>return</code> statement). </dd></dl>
 
 </div>
 </div>
@@ -427,9 +333,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Computes and prints the sine (in radians) of each element in <code>VetP</code>. </p>
 <p>Computes and prints the sine (sin(x)) of the values in the main vector. </p>
-<dl class="section pre"><dt>Precondition</dt><dd>Main vector populated and stored in the corresponding pointer or array. </dd></dl>
-<dl class="section post"><dt>Postcondition</dt><dd>Values converted to sin(x) are printed to the user. </dd></dl>
 
 </div>
 </div>
@@ -445,6 +350,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Primary 16-element vector storing integer values in [2, 26] shared across operations. </p>
 
 </div>
 </div>
