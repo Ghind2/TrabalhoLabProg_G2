@@ -10,8 +10,8 @@
 
 #include <stdio.h>
 #include <string.h>
-#include "functions.h"
-#include "help.h"
+#include "functions-grupo2.h"
+#include "help-grupo2.h"
 
 /**
  * @brief Runs the main interactive loop for VecLab 16.
