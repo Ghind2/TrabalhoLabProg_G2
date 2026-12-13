@@ -293,3 +293,156 @@ int prodVet(int vetor[16]) {
 
     printf("Produto interno: %d\n", soma);
 }
+
+/**
+ * @brief Computes and prints the least common multiple (MMC) for each pair of adjacent elements in @c VetP.
+ */
+void mmcvet() {
+	int a, b, resto, mmc, mdc;
+
+	printf("\nMinimo multiplo comum de cada dois numeros seguidos: \n");
+
+	for (int i = 0; i < 15; i++) {
+		a = VetP[i];
+		b = VetP[i +1];
+
+	// Algoritmo para calcular o maximo divisor comum.
+		while (b != 0) {
+			resto = a % b;
+			a = b;
+			b = resto;
+		}
+		mdc = a;
+		mmc = (VetP[i] / mdc) * VetP[i + 1];
+
+		printf("Posicoes %d e %d: MMC(%d, %d) = %d\n", i +1, i + 2, VetP[i], VetP[i + 1], mmc);
+	}
+}
+
+/**
+ * @brief Generates and prints a 16x16 matrix from the product of @p vetor and a user-supplied row.
+ *
+ * @param vetor Column/row factor of 16 integers (typically @c VetP).
+ * @return Allocated 16x16 matrix pointer, or @c NULL if memory allocation fails.
+ */
+int **Nmatr(int vetor[16]) {
+
+    int novoVetor[16];
+    int i, j;
+    int **matriz = malloc(sizeof(int *) * 16);
+    if (matriz == NULL) {
+        return NULL;
+    }
+
+    for (i = 0; i < 16; i++) {
+        matriz[i] = malloc(sizeof(int) * 16);
+        if (matriz[i] == NULL) {
+            // se falhar a meio, liberta o que já foi alocado
+            for (int k = 0; k < i; k++) {
+                free(matriz[k]);
+            }
+            free(matriz);
+            return NULL;
+        }
+    }
+
+    printf("Introduza os 16 elementos do novo vetor:\n");
+
+    for (i = 0; i < 16; i++) {
+        printf("Elemento %d: ", i + 1);
+        scanf("%d", &novoVetor[i]);
+    }
+
+
+    for (i = 0; i < 16; i++) {
+        for (j = 0; j < 16; j++) {
+
+            matriz[i][j] = vetor[i] * novoVetor[j];
+
+        }
+    }
+
+    printf("\nMatriz resultante (16x16):\n");
+    for (i = 0; i < 16; i++) {
+        for (j = 0; j < 16; j++) {
+            printf("%4d", matriz[i][j]);
+        }
+        printf("\n"); // Muda de linha ao fim de cada uma das 16 linhas
+    }
+    return matriz;
+}
+
+/**
+ * @brief Computes the exact integer determinant of a square matrix using the Bareiss algorithm.
+ *
+ * Allocates a working copy in @c long @c long to preserve exact divisions and avoid
+ * intermediate overflow without modifying the input matrix.
+ *
+ * @param mats Double pointer to the original square integer matrix.
+ * @param size Dimension of the square matrix (for example, @c 16).
+ * @return Exact determinant as a 64-bit integer (@c long @c long), or @c 0 on allocation failure.
+ */
+long long calcDet(int **mats, int size) {
+    // 1. Allocate an independent copy in long long to avoid overflow in intermediate calculations
+    long long **cop = malloc(sizeof(long long *) * size);
+    if (cop == NULL) return 0;
+
+    for (int i = 0; i < size; i++) {
+        cop[i] = malloc(sizeof(long long) * size);
+        if (cop[i] == NULL) {
+            for (int k = 0; k < i; k++) {
+                free(cop[k]);
+            }
+            free(cop);
+            return 0;
+        }
+        for (int j = 0; j < size; j++) {
+            cop[i][j] = (long long)mats[i][j];
+        }
+    }
+
+    long long sinal = 1;
+    long long piv_anterior = 1;
+
+    // 2. Exact triangular elimination (Bareiss algorithm)
+    for (int k = 0; k < size - 1; k++) {
+        // If current pivot is 0, search below for a row with a non-zero element in column k
+        if (cop[k][k] == 0) {
+            int trocou = 0;
+            for (int r = k + 1; r < size; r++) {
+                if (cop[r][k] != 0) {
+                    long long *temp = cop[k];
+                    cop[k] = cop[r];
+                    cop[r] = temp;
+                    sinal = -sinal;
+                    trocou = 1;
+                    break;
+                }
+            }
+            // If the entire column below the pivot is zero, the determinant is 0
+            if (!trocou) {
+                for (int i = 0; i < size; i++) free(cop[i]);
+                free(cop);
+                return 0;
+            }
+        }
+
+        // Update the bottom-right submatrix keeping exact integer divisions
+        for (int i = k + 1; i < size; i++) {
+            for (int j = k + 1; j < size; j++) {
+                cop[i][j] = (cop[k][k] * cop[i][j] - cop[i][k] * cop[k][j]) / piv_anterior;
+            }
+        }
+        piv_anterior = cop[k][k];
+    }
+
+    long long det = sinal * cop[size - 1][size - 1];
+
+    // 3. Free the temporary copy memory
+    for (int i = 0; i < size; i++) {
+        free(cop[i]);
+    }
+    free(cop);
+
+    return det;
+}
