@@ -1,6 +1,6 @@
 /**
  * @file help-grupo2.c
- * @author Alexandre Ferreira.
+ * @author Alexandre Ferreira
  * @brief Interactive terminal help, reference manual, and menu display routines for VecLab 16.
  *
  * Code for the command string macros and user-interface output functions that guide
@@ -147,87 +147,4 @@ void help_funcao(int num_funcao) {
             break;
 
         case 0:
-            printf("  \033[1;37mOpcao 0     ::  Encerrar Programa\033[0m\n");
-            printf("  --------------------------------------------------------------------\n");
-            printf("  \033[1;94mSinopse:\033[0m     veclab16 > 0\n");
-            printf("  \033[1;94mDescricao:\033[0m   Termina a sessao atual e sai do ambiente VecLab 16.\n\n");
-            break;
-
-        default:
-            printf("  \033[1;31m[!] A opcao %d nao existe.\033[0m Escreva '--help' para ver as opcoes validas.\n\n", num_funcao);
-    }
-
-    printf("----------------------------------\n\n");
-}
-
-//funcao do manual de referencia
-void man_page() {
-    printf("\n  ====================================================================\n");
-    printf("  VECLAB16                Manual de Referencia             VECLAB16   \n");
-    printf("  ====================================================================\n\n");
-
-    printf("  \033[1;37mNOME\033[0m\n");
-    printf("      veclab16 - ambiente interativo de calculo vetorial e matricial\n\n");
-
-    printf("  \033[1;37mSINOPSE\033[0m\n");
-    printf("      veclab16 > [\033[1;94m1-11\033[0m] | [\033[1;94m<num> -h\033[0m] | [\033[1;94m--help\033[0m] | [\033[1;94mman\033[0m] | [\033[1;94mmenu\033[0m] | [\033[1;94m0\033[0m]\n\n");
-
-    printf("  \033[1;37mDESCRICAO\033[0m\n");
-    printf("      O VecLab 16 processa um vetor principal (VetP) de 16 elementos\n");
-    printf("      inteiros restritos ao intervalo, permitindo efetuar\n");
-    printf("      operacoes aritmeticas, trigonometricas e matriciais.\n\n");
-
-    printf("  \033[1;37mOPCOES E COMANDOS\033[0m\n");
-    printf("      \033[1;94m1 - 10\033[0m    Executa a operacao matematica selecionada sobre o VetP.\n");
-    printf("      \033[1;94m<num> -h\033[0m  Mostra a especificacao tecnica da opcao <num>.\n");
-    printf("      \033[1;94m11\033[0m        Mostra a ajuda rapida de comandos (igual a --help).\n");
-    printf("      \033[1;94m--help\033[0m    Mostra a ajuda rapida de comandos.\n");
-    printf("      \033[1;94mman\033[0m       Mostra esta pagina completa de referencia.\n");
-    printf("      \033[1;94mmenu\033[0m      Volta a apresentar o menu principal de operacoes.\n");
-    printf("      \033[1;94mvet\033[0m       Apresenta os 16 elementos atuais do Vetor Principal.\n");
-    printf("      \033[1;94mclear\033[0m     Limpa o ecra do terminal e volta a mostrar o menu.\n");
-    printf("      \033[1;94m0\033[0m         Termina a execucao do programa.\n\n");
-
-    printf("  \033[1;37mEXEMPLOS\033[0m\n");
-    printf("      veclab16 > 4        Calcula o valor maximo presente no VetP.\n");
-    printf("      veclab16 > 9 -h     Explica como e gerada a matriz 16x16.\n");
-    printf("      veclab16 > --help   Mostra o resumo rapido de utilizacao.\n\n");
-
-    printf("  \033[1;37mNOTAS E REGRAS DE UTILIZACAO\033[0m\n");
-    printf("      * O Vetor Principal (VetP) tem de conter exatamente 16 valores\n");
-    printf("        inteiros no intervalo fechado [2, 26].\n");
-    printf("      * A opcao 10 (Determinante) depende obrigatoriamente da matriz\n");
-    printf("        gerada previamente pela opcao 9.\n");
-    printf("      * Todos os comandos tem de ser confirmados com a tecla ENTER.\n\n");
-
-    printf("  ====================================================================\n");
-    printf("  VecLab16 v1.0              Dezembro 2026                VECLAB16   \n");
-    printf("  ====================================================================\n");
-}
-
-//funcao do menu
-void main_menu() {
-    printf("\n  ====================================================================\n");
-    printf("                  \033[1;37m//  VECLAB 16 : MENU DE OPERACOES  //\033[0m\n");
-    printf("  ====================================================================\n\n");
-
-    printf("  \033[1;37mOPERACOES VETORIAIS\033[0m\n");
-    printf("  --------------------------------------------------------------------\n");
-    printf("    \033[1;94m%2d\033[0m  ->  Descobrir os multiplos de 3 dentro do vetor\n", 1);
-    printf("    \033[1;94m%2d\033[0m  ->  Somar as duas metades do vetor principal\n", 3);
-    printf("    \033[1;94m%2d\033[0m  ->  Determinar o valor maximo dos elementos\n", 4);
-    printf("    \033[1;94m%2d\033[0m  ->  Ordenar elementos (exceto o primeiro e o ultimo)\n", 5);
-    printf("    \033[1;94m%2d\033[0m  ->  Calcular o seno (sin) de cada elemento\n", 6);
-    printf("    \033[1;94m%2d\033[0m  ->  Calcular o MMC entre os pares do vetor\n\n", 8);
-
-    printf("  \033[1;37mALGEBRA LINEAR & MATRIZES\033[0m\n");
-    printf("  --------------------------------------------------------------------\n");
-    printf("    \033[1;94m%2d\033[0m  ->  Gerar matriz 2x16 (vetor principal + linha aleatoria)\n", 2);
-    printf("    \033[1;94m%2d\033[0m  ->  Calcular o produto interno com outro vetor\n", 7);
-    printf("    \033[1;94m%2d\033[0m  ->  Gerar matriz 16x16 (produto por outra linha)\n", 9);
-    printf("    \033[1;94m%2d\033[0m  ->  Calcular o determinante da matriz formada na opcao 9\n\n", 10);
-
-    printf("  ====================================================================\n");
-    printf("    \033[1;94m11\033[0m Ajuda (\033[1;37m--help\033[0m)   |   \033[1;37m<num> -h\033[0m Detalhes   |   \033[1;94m%2d\033[0m Sair\n", 0);
-    printf("  ====================================================================\n");
-}
+            printf("  \033[1;37mOpcao 0     ::  Encerrar Programa\033
