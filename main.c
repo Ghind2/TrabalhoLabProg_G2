@@ -1,6 +1,6 @@
 /**
  * @file main.c
- * @authors Guilherme B. Barcelos, Leonor ..., Bernardo ... , Inês ..., Alexandre ..., Simão ... .
+ * @authors Guilherme B. Barcelos, Leonor Gomes, Bernardo Dias , Inês Teixeira, Alexandre Ferreira, Simão Viela.
  * @brief Interactive entry point and command loop for the VecLab 16 application.
  *
  * Reads the 16-element main vector, displays the operations menu, parses text
