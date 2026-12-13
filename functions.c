@@ -1,3 +1,8 @@
+/**
+ * @file functions.c
+ * @authors Guilherme B. Barcelos, Bernardo Dias, Alexandre Ferreira, Simão Viela.
+ * @brief Codes of functions used to manipulate vectors and matrices in the program.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
