@@ -1,3 +1,11 @@
+/**
+ * @file help-grupo2.c
+ * @author Alexandre Ferreira.
+ * @brief Interactive terminal help, reference manual, and menu display routines for VecLab 16.
+ *
+ * Code for the command string macros and user-interface output functions that guide
+ * users through vector and matrix operations on the 16-element main vector.
+ */
 #include <stdio.h>
 #include "help-grupo2.h"
 
