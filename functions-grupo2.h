@@ -1,5 +1,5 @@
 /**
- * @file functions.h
+ * @file functions-grupo2.h
  * @authors Guilherme B. Barcelos, Bernardo Dias, Alexandre Ferreira, Simão Viela.
  * @brief Declarations of functions used to manipulate vectors and matrices in the program.
  */
